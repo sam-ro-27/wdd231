@@ -11,3 +11,26 @@
         display: none;
     }
 }
+@media (min-width: 640px) {
+    main {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+
+    main h1 {
+        grid-column: 1 / -1;
+    }
+
+    main form {
+        grid-column: 1;
+    }
+
+    .membership-cards {
+        grid-column: 2;
+    }
+
+    dialog {
+        grid-column: 1 / -1;
+    }
+}

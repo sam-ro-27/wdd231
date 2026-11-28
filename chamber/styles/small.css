@@ -98,3 +98,18 @@ footer {
     padding: 0.5rem 1rem;
     text-decoration: none;
 }
+.membership-cards .card {
+    animation: cardIn 1s ease-out;
+}
+
+@keyframes cardIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
