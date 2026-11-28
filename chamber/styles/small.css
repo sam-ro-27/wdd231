@@ -151,3 +151,13 @@ form button {
     padding: 1rem;
     background-color: #f0f0f0;
 }
+dialog {
+    margin: auto;
+    max-width: 500px;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
