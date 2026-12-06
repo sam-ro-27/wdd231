@@ -34,4 +34,33 @@
     dialog {
         grid-column: 1 / -1;
     }
-}
+        @media (min-width: 641px) {
+    
+            main h1,
+            #visit-message,
+            .discover-grid {
+                grid-column: 1 / -1;
+            }
+    
+            .discover-grid {
+                grid-template-areas:
+                    "card1 card2"
+                    "card3 card4"
+                    "card5 card6"
+                    "card7 card8";
+            }
+    
+            .discover-grid img:hover {
+                filter: brightness(1.1);
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            }
+        }
+    
+        @media (min-width: 1025px) {
+            .discover-grid {
+                grid-template-areas:
+                    "card1 card2 card3 card4"
+                    "card5 card6 card7 card8";
+            }
+        }
+    }

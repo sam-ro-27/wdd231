@@ -110,6 +110,7 @@ footer {
         transform: translateY(0);
     }
 }
+
 form {
     display: flex;
     flex-direction: column;
@@ -149,6 +150,7 @@ form button {
     background-color: #f0f0f0;
     animation: cardIn 1s ease-out;
 }
+
 dialog {
     margin: auto;
     max-width: 500px;
@@ -159,6 +161,7 @@ dialog {
 dialog::backdrop {
     background-color: rgba(0, 0, 0, 0.5);
 }
+
 .discover-grid {
     display: grid;
     grid-template-areas:
