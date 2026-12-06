@@ -11,7 +11,7 @@ export const places = [
         "description": "A museum in downtown Edinburg that shares the history of South Texas and the Rio Grande Valley.",
         "image": "images/museum.webp"
     },
-        {
+    {
         "name": "Edinburg Scenic Wetlands and World Birding Center",
         "address": "714 S Raul Longoria Rd, Edinburg, TX 78542",
         "description": "Wetlands, trails, and bird watching in Edinburg, with native plants and wildlife.",
@@ -47,4 +47,24 @@ export const places = [
         "description": "A sports complex in Edinburg with fields for soccer, baseball, and other sports.",
         "image": "images/sports.webp"
     }
+    import { places } from "../data/discover.mjs";
+
+const message = document.querySelector("#visit-message");
+const lastVisit = localStorage.getItem("lastVisit");
+const now = Date.now();
+
+if (!lastVisit) {
+    message.textContent = "Welcome! Let us know if you have any questions.";
+} else {
+    const days = Math.floor((now - Number(lastVisit)) / 86400000);
+    if (days < 1) {
+        message.textContent = "Back so soon! Awesome!";
+    } else if (days === 1) {
+        message.textContent = "You last visited 1 day ago.";
+    } else {
+        message.textContent = `You last visited ${days} days ago.`;
+    }
+}
+
+localStorage.setItem("lastVisit", now);
 ];
