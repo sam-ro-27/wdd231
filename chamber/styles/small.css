@@ -98,9 +98,6 @@ footer {
     padding: 0.5rem 1rem;
     text-decoration: none;
 }
-.membership-cards .card {
-    animation: cardIn 1s ease-out;
-}
 
 @keyframes cardIn {
     from {
@@ -150,6 +147,7 @@ form button {
     border-radius: 8px;
     padding: 1rem;
     background-color: #f0f0f0;
+    animation: cardIn 1s ease-out;
 }
 dialog {
     margin: auto;
