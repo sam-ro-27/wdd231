@@ -1,3 +1,10 @@
+const hamButton = document.querySelector('#menu');
+const navigation = document.querySelector('nav');
+
+hamButton.addEventListener('click', () => {
+    navigation.classList.toggle('open');
+    hamButton.classList.toggle('open');
+});
 document.querySelector("#currentyear").textContent = new Date().getFullYear();
 document.querySelector("#lastModified").textContent = `Last Modification: ${document.lastModified}`;
 
@@ -54,9 +61,9 @@ async function apiFetch() {
 }
 function displayResults(data) {
     currentTemp.innerHTML = `${data.main.temp}&deg;F`;
-    const iconsrc = `https://openweathermap.org/img/wn/${data.weather[0].icon}@2x.png`;
+    const iconSrc = `https://openweathermap.org/img/wn/${data.weather[0].icon}@2x.png`;
     const desc = data.weather[0].description;
-    weatherIcon.setAttribute('src', iconsrc);
+    weatherIcon.setAttribute('src', iconSrc);
     weatherIcon.setAttribute('alt', desc);
     captionDesc.textContent = desc;
 }
