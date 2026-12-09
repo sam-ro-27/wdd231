@@ -101,4 +101,11 @@ nav.open {
     #menu {
         display: none;
     }
+    .site-title {
+        font-family: 'Roboto Slab', serif;
+        color: #ffffff;
+        font-size: 2rem;
+        font-weight: bold;
+        margin: 0;
+    }
 }
