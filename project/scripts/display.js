@@ -1,7 +1,7 @@
-import { calculatorItems } from "../data/calculator.mjs";
-
 async function displayItems() {
     try {
+        const response = await fetch('data/calculator.json');
+        const calculatorItems = await response.json();
         const container = document.querySelector('#items');
         calculatorItems.forEach((item) => {
             const card = document.createElement('div');
