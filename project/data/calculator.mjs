@@ -54,4 +54,40 @@ export const calculatorItems = [
         level: "Medium",
         description: "A reading that shows how balanced a person is."
     },
+    {
+        name: "Clarity",
+        type: "reading",
+        level: "Medium",
+        description: "A reading that shows how clear a person's thinking is."
+    },
+    {
+        name: "Motivation",
+        type: "reading",
+        level: "High",
+        description: "A reading that shows how motivated a person is."
+    },
+    {
+        name: "Rest",
+        type: "reading",
+        level: "Low",
+        description: "A reading that shows how much rest a person has had."
+    },
+    {
+        name: "Patience",
+        type: "reading",
+        level: "Medium",
+        description: "A reading that shows how patient a person is."
+    },
+    {
+        name: "Confidence",
+        type: "reading",
+        level: "High",
+        description: "A reading that shows how confident a person is."
+    },
+    {
+        name: "Well-being",
+        type: "reading",
+        level: "Medium",
+        description: "A reading that shows how well a person is doing."
+    }
 ];
