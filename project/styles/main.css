@@ -19,9 +19,14 @@ header {
 }
 
 nav {
+    display: none;
     background-color: #1770c4;
     padding: 0.5rem;
     text-align: center;
+}
+
+nav.open {
+    display: block;
 }
 
 nav a {
@@ -46,6 +51,10 @@ footer {
     position: fixed;
     bottom: 0;
     width: 100%;
+}
+
+footer a {
+    color: #ffffff;
 }
 
 @media (max-width: 600px) {
@@ -79,12 +88,55 @@ footer {
     content: "✖";
 }
 
-nav {
-    display: none;
+.site-title {
+    font-family: 'Roboto Slab', serif;
+    color: #ffffff;
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0;
 }
 
-nav.open {
+#items {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+#items div {
+    background-color: #ffffff;
+    border: 1px solid #003366;
+    padding: 1rem;
+}
+
+form {
+    background-color: #ffffff;
+    border: 1px solid #003366;
+    padding: 1.5rem;
+    max-width: 600px;
+}
+
+form label {
     display: block;
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    display: block;
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.25rem;
+    box-sizing: border-box;
+}
+
+form button {
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #003366;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
 }
 
 @media (min-width: 640px) {
@@ -101,11 +153,17 @@ nav.open {
     #menu {
         display: none;
     }
-    .site-title {
-        font-family: 'Roboto Slab', serif;
-        color: #ffffff;
-        font-size: 2rem;
-        font-weight: bold;
-        margin: 0;
+
+    #items {
+        grid-template-columns: 1fr 1fr 1fr;
     }
+    footer a {
+        color: #ffffff;
+        background-color: #2e7d32;
+        font-weight: bold;
+        text-decoration: none;
+        padding: 0.5rem 1rem;
+        border-radius: 0.5rem;
+        margin-left: 0.5rem;
+        }
 }
